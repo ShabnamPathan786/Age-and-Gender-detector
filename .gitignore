@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv2/
+venv/
+.venv/
+env/
+.env/
+
+# Datasets and Large Files
+dataset/
+model.h5
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Developer tools
+.idea/
+.vscode/
+
+# Local outputs & logs
+output.jpg
+*.log
+history.json
